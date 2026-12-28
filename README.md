@@ -1,6 +1,6 @@
 # Breast Cancer Classification
 
-[View the analysis notebook](breast_cancer_classification%283%29.ipynb)
+[View the analysis notebook](breast_cancer_classification.ipynb)
 
 How many malignant cases does each model miss, and how many benign cases does it flag? I compared six configurations of a decision tree, k-nearest neighbors (kNN) and logistic regression on the same 143 test cases.
 
@@ -45,4 +45,4 @@ python -m pip install jupyterlab pandas numpy matplotlib seaborn scikit-learn
 python -m jupyterlab
 ```
 
-Open [the notebook](breast_cancer_classification%283%29.ipynb) with a Python 3 kernel and run all cells in order. The notebook loads the dataset directly from UCI, so an internet connection is required. The table above reflects the saved notebook outputs.
+Open [the notebook](breast_cancer_classification.ipynb) with a Python 3 kernel and run all cells in order. The notebook loads the dataset directly from UCI, so an internet connection is required. The table above reflects the saved notebook outputs.
